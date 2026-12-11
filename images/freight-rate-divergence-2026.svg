@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Diverging container freight rates by lane, week ending 4 December 2026">
+  <rect width="1200" height="630" fill="#f8f9fa"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#0B1F3A"/>
+
+  <text x="70" y="82" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3" fill="#C9A86A" font-weight="bold">KJADEHOME  /  MARKET ANALYSIS</text>
+  <text x="70" y="140" font-family="Arial,Helvetica,sans-serif" font-size="44" fill="#0B1F3A" font-weight="bold">One Week, Two Directions</text>
+  <text x="70" y="180" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#5a6a7a">Lane-level rate change, week ending 4 December 2026</text>
+
+  <line x1="600" y1="220" x2="600" y2="530" stroke="#c9d2dc" stroke-width="2"/>
+  <text x="600" y="558" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#8a97a4" text-anchor="middle">0%  week on week</text>
+
+  <g font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#0B1F3A">
+    <text x="70" y="266">Shanghai &#8594; US West Coast</text>
+    <text x="70" y="336">Shanghai &#8594; US East Coast</text>
+    <text x="70" y="406">Shanghai &#8594; Europe</text>
+    <text x="70" y="476">Shanghai &#8594; Mediterranean</text>
+  </g>
+
+  <g font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold">
+    <rect x="394" y="243" width="206" height="34" rx="3" fill="#6B7C93"/>
+    <text x="380" y="267" fill="#6B7C93" text-anchor="end">-4.18%</text>
+
+    <rect x="501" y="313" width="99" height="34" rx="3" fill="#6B7C93"/>
+    <text x="487" y="337" fill="#6B7C93" text-anchor="end">-2.01%</text>
+
+    <rect x="600" y="383" width="220" height="34" rx="3" fill="#C9A86A"/>
+    <text x="834" y="407" fill="#B08C48">+7.72%</text>
+
+    <rect x="600" y="453" width="89" height="34" rx="3" fill="#C9A86A"/>
+    <text x="703" y="477" fill="#B08C48">+3.12%</text>
+  </g>
+
+  <line x1="70" y1="590" x2="1130" y2="590" stroke="#dde4ea" stroke-width="1"/>
+  <text x="70" y="616" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#8a97a4">Source: Shanghai Shipping Exchange SCFI, 4 December 2026 reading. US lanes USD/FEU, Europe lanes USD/TEU.</text>
+</svg>
