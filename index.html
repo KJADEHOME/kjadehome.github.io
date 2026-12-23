@@ -77,6 +77,24 @@ body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333;line-height:1.6;
 .header .stats{flex-direction:column;gap:10px;}
 .section{padding:40px 15px;}
 }
+
+.concept-edit{background:#f8f9fa;padding:60px 20px;border-top:3px solid #C9A86A;border-bottom:1px solid #e2e8f0;}
+.concept-edit-inner{max-width:1200px;margin:auto;}
+.concept-edit .eyebrow{text-align:center;color:#C9A86A;font-weight:bold;letter-spacing:2px;font-size:13px;margin-bottom:10px;}
+.concept-edit h2{text-align:center;font-size:28px;margin-bottom:12px;color:#0B1F3A;}
+.concept-edit .lead{text-align:center;max-width:720px;margin:0 auto 36px;color:#555;font-size:16px;}
+.concept-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+.concept-card{background:#fff;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;}
+.concept-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.concept-card .body{padding:20px 20px 24px;}
+.concept-card .kicker{color:#C9A86A;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;}
+.concept-card h3{color:#0B1F3A;font-size:18px;margin:8px 0 10px;}
+.concept-card p{color:#666;font-size:14px;margin:0 0 14px;}
+.concept-card a{color:#0B1F3A;font-weight:bold;font-size:14px;text-decoration:none;border-bottom:1px solid #C9A86A;}
+.concept-foot{text-align:center;margin-top:30px;color:#666;font-size:14px;}
+.concept-foot a.btn{margin-top:14px;}
+@media (max-width:1024px){.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:768px){.concept-grid{grid-template-columns:1fr;}.concept-edit{padding:40px 15px;}.concept-edit .lead{font-size:15px;}}
 </style>
 <!-- Organization Schema - 帮助AI理解你的公司 -->
 <script type="application/ld+json">
@@ -165,6 +183,46 @@ body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333;line-height:1.6;
 ✓ QA Inspection &nbsp;|&nbsp; 
 ✓ On-Time Shipping
 </div>
+
+<!-- The Concept Edit -->
+<div class="concept-edit">
+<div class="concept-edit-inner">
+<p class="eyebrow">THE CONCEPT EDIT &nbsp;·&nbsp; CHRISTMAS 2027</p>
+<h2>The Concept Edit</h2>
+<p class="lead">Seasonal concept studies from our product development desk. Single-material designs, open for development &mdash; not in production.</p>
+<div class="concept-grid">
+<div class="concept-card">
+<img src="images/concepts/concept-01-ceramic.webp" alt="Concept study: four graduated ceramic mugs stacked into a tree silhouette">
+<div class="body">
+<span class="kicker">Concept 01 &middot; Ceramic</span>
+<h3>Stacking Tree Mugs</h3>
+<p>Four graduated stoneware mugs stack into a tree silhouette. The graded glaze does the festive work &mdash; no added parts.</p>
+<a href="#quote">Discuss this concept &rarr;</a>
+</div>
+</div>
+<div class="concept-card">
+<img src="images/concepts/concept-02-glass.webp" alt="Concept study: pressed glass tumbler with embossed fir and star relief">
+<div class="body">
+<span class="kicker">Concept 02 &middot; Glass</span>
+<h3>Embossed Snowlight Tumbler</h3>
+<p>Mould-embossed fir and star relief throws snowflake caustics when filled. One material, one mould, no decoration applied.</p>
+<a href="#quote">Discuss this concept &rarr;</a>
+</div>
+</div>
+<div class="concept-card">
+<img src="images/concepts/concept-03-acrylic.webp" alt="Concept study: three graduated PMMA acrylic spice jars on a matching tray">
+<div class="body">
+<span class="kicker">Concept 03 &middot; Acrylic</span>
+<h3>Graduated Spice Trio</h3>
+<p>Three PMMA jars on a matching acrylic tray. Red, green and white seasonings carry the Christmas palette &mdash; no applied decoration.</p>
+<a href="#quote">Discuss this concept &rarr;</a>
+</div>
+</div>
+</div>
+<p class="concept-foot">Concept study only &mdash; not in production, no samples available. <a href="#quote" class="btn btn-secondary">Enquire about development &rarr;</a></p>
+</div>
+</div>
+<!-- /The Concept Edit -->
 
 <!-- Product Categories -->
 <div class="section">
